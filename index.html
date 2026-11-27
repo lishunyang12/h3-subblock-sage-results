@@ -30,7 +30,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
 </style></head><body><main>
 <h1>SubBlock Sage attention: MiniMax-H3 on one RTX PRO 6000</h1>
 <p class="lead">Three clips generated with the BF16 reference, the default <code>SUBBLOCK_SAGE_ATTN</code> setting, and a conservative one. One play button and one seek bar control all three players of a clip; choose which one you hear.</p>
-<div class="warn"><strong>This backend is lossy.</strong> The videos and audio differ visibly from the BF16 reference. It is opt-in and experimental, SM120 only, and not recommended as a default. Judge the output below before using it.</div>
+<div class="warn"><strong>This backend is lossy.</strong> The videos and audio differ visibly from the BF16 reference. It is opt-in and experimental and runs on SM120 only. The numbers below are its measured speed and quality trade-off.</div>
 <h2>Speed</h2>
 <div class="tablewrap"><table><thead><tr><th>Setting</th><th>s / clip (3 clips)</th><th>Mean</th><th>Speedup</th></tr></thead><tbody>
 <tr><td>BF16 cuDNN attention (reference)</td><td>496.1 / 494.9 / 495.7</td><td>495.5</td><td>1.00x</td></tr>
